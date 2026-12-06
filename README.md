@@ -5,7 +5,7 @@ hydropower and gas (CCGT) across 186 countries, five Shared Socioeconomic Pathwa
 This repository holds the models, the input data books and the results.
 
 It builds on the SSP-linked cost-of-capital scenarios of Hatton et al. (2026)
-(Zenodo record 22796912) and was carried out at Imperial College London (project brief No. 55, supervisors Adam Hawkes and Luke Hatton).
+(Zenodo record 22796912) and was carried out at Imperial College London.
 
 Authors: Tejesh Vir S. Sandhu and Karthik Venkatesh.
 
@@ -59,8 +59,7 @@ Every script checks its own results and stops if a check fails. Re-running the s
 
 The Python code is the authors' own. The Excel books contain values taken from published sources (Hatton et al., IRENA,
 IEA, IPCC AR6 / IMAGE, NREL ATB, IGU, FRED, NESO, ORIT). Those values remain under their owners' terms; see
-`DATA_LICENCES.md`. Raw source files are not included.
-
+`DATA_LICENCES.md`. 
 ## Use of generative AI
 
 Code written with the help of Claude (Anthropic). Methodological decisions, data choices, interpretation and conclusions are the authors'.
