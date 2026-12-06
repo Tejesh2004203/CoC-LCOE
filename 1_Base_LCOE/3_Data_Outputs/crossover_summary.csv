@@ -1,0 +1,121 @@
+WACC case,Policy,Technology,SSP,countries,cheaper_from_2026,median_crossover_of_the_rest,never_by_2100
+CENTRAL,Strong,Hydropower,SSP1,186,64,2050.0,45
+CENTRAL,Strong,Hydropower,SSP2,186,71,2060.0,27
+CENTRAL,Strong,Hydropower,SSP3,186,71,2067.5,37
+CENTRAL,Strong,Hydropower,SSP4,186,71,2060.0,29
+CENTRAL,Strong,Hydropower,SSP5,186,71,2055.0,41
+CENTRAL,Strong,Offshore wind,SSP1,151,38,2075.0,38
+CENTRAL,Strong,Offshore wind,SSP2,151,37,2075.0,30
+CENTRAL,Strong,Offshore wind,SSP3,151,37,2100.0,60
+CENTRAL,Strong,Offshore wind,SSP4,151,37,2075.0,37
+CENTRAL,Strong,Offshore wind,SSP5,151,37,2075.0,25
+CENTRAL,Strong,Onshore wind,SSP1,186,113,2035.0,1
+CENTRAL,Strong,Onshore wind,SSP2,186,111,2040.0,1
+CENTRAL,Strong,Onshore wind,SSP3,186,110,2040.0,3
+CENTRAL,Strong,Onshore wind,SSP4,186,112,2040.0,1
+CENTRAL,Strong,Onshore wind,SSP5,186,111,2040.0,1
+CENTRAL,Strong,Solar PV,SSP1,186,124,2030.0,0
+CENTRAL,Strong,Solar PV,SSP2,186,120,2035.0,0
+CENTRAL,Strong,Solar PV,SSP3,186,118,2035.0,1
+CENTRAL,Strong,Solar PV,SSP4,186,123,2030.0,0
+CENTRAL,Strong,Solar PV,SSP5,186,120,2035.0,0
+CENTRAL,Weak,Hydropower,SSP1,186,54,2060.0,66
+CENTRAL,Weak,Hydropower,SSP2,186,56,2060.0,42
+CENTRAL,Weak,Hydropower,SSP3,186,57,2075.0,57
+CENTRAL,Weak,Hydropower,SSP4,186,56,2060.0,47
+CENTRAL,Weak,Hydropower,SSP5,186,54,2060.0,55
+CENTRAL,Weak,Offshore wind,SSP1,151,34,2075.0,46
+CENTRAL,Weak,Offshore wind,SSP2,151,31,2075.0,37
+CENTRAL,Weak,Offshore wind,SSP3,151,31,2100.0,67
+CENTRAL,Weak,Offshore wind,SSP4,151,32,2075.0,48
+CENTRAL,Weak,Offshore wind,SSP5,151,31,2075.0,30
+CENTRAL,Weak,Onshore wind,SSP1,186,98,2040.0,2
+CENTRAL,Weak,Onshore wind,SSP2,186,98,2040.0,1
+CENTRAL,Weak,Onshore wind,SSP3,186,96,2050.0,7
+CENTRAL,Weak,Onshore wind,SSP4,186,98,2040.0,2
+CENTRAL,Weak,Onshore wind,SSP5,186,98,2040.0,2
+CENTRAL,Weak,Solar PV,SSP1,186,116,2030.0,0
+CENTRAL,Weak,Solar PV,SSP2,186,112,2035.0,0
+CENTRAL,Weak,Solar PV,SSP3,186,111,2035.0,1
+CENTRAL,Weak,Solar PV,SSP4,186,115,2035.0,0
+CENTRAL,Weak,Solar PV,SSP5,186,112,2035.0,0
+HIGH,Strong,Hydropower,SSP1,186,52,2060.0,75
+HIGH,Strong,Hydropower,SSP2,186,55,2060.0,53
+HIGH,Strong,Hydropower,SSP3,186,56,2075.0,62
+HIGH,Strong,Hydropower,SSP4,186,56,2060.0,53
+HIGH,Strong,Hydropower,SSP5,186,52,2075.0,57
+HIGH,Strong,Offshore wind,SSP1,151,30,2075.0,46
+HIGH,Strong,Offshore wind,SSP2,151,30,2075.0,40
+HIGH,Strong,Offshore wind,SSP3,151,30,2100.0,72
+HIGH,Strong,Offshore wind,SSP4,151,30,2075.0,51
+HIGH,Strong,Offshore wind,SSP5,151,30,2075.0,31
+HIGH,Strong,Onshore wind,SSP1,186,93,2040.0,2
+HIGH,Strong,Onshore wind,SSP2,186,92,2040.0,1
+HIGH,Strong,Onshore wind,SSP3,186,92,2050.0,8
+HIGH,Strong,Onshore wind,SSP4,186,93,2040.0,2
+HIGH,Strong,Onshore wind,SSP5,186,92,2040.0,2
+HIGH,Strong,Solar PV,SSP1,186,111,2030.0,0
+HIGH,Strong,Solar PV,SSP2,186,111,2035.0,0
+HIGH,Strong,Solar PV,SSP3,186,110,2035.0,1
+HIGH,Strong,Solar PV,SSP4,186,111,2030.0,0
+HIGH,Strong,Solar PV,SSP5,186,111,2035.0,0
+HIGH,Weak,Hydropower,SSP1,186,33,2050.0,84
+HIGH,Weak,Hydropower,SSP2,186,35,2060.0,65
+HIGH,Weak,Hydropower,SSP3,186,35,2075.0,79
+HIGH,Weak,Hydropower,SSP4,186,35,2060.0,68
+HIGH,Weak,Hydropower,SSP5,186,24,2075.0,94
+HIGH,Weak,Offshore wind,SSP1,151,29,2075.0,48
+HIGH,Weak,Offshore wind,SSP2,151,29,2100.0,44
+HIGH,Weak,Offshore wind,SSP3,151,29,2100.0,82
+HIGH,Weak,Offshore wind,SSP4,151,29,2075.0,55
+HIGH,Weak,Offshore wind,SSP5,151,29,2100.0,38
+HIGH,Weak,Onshore wind,SSP1,186,88,2040.0,2
+HIGH,Weak,Onshore wind,SSP2,186,88,2050.0,1
+HIGH,Weak,Onshore wind,SSP3,186,88,2050.0,9
+HIGH,Weak,Onshore wind,SSP4,186,88,2040.0,3
+HIGH,Weak,Onshore wind,SSP5,186,88,2050.0,2
+HIGH,Weak,Solar PV,SSP1,186,111,2035.0,0
+HIGH,Weak,Solar PV,SSP2,186,110,2035.0,0
+HIGH,Weak,Solar PV,SSP3,186,110,2040.0,1
+HIGH,Weak,Solar PV,SSP4,186,111,2035.0,0
+HIGH,Weak,Solar PV,SSP5,186,110,2035.0,0
+LOW,Strong,Hydropower,SSP1,186,82,2050.0,28
+LOW,Strong,Hydropower,SSP2,186,92,2060.0,18
+LOW,Strong,Hydropower,SSP3,186,94,2060.0,27
+LOW,Strong,Hydropower,SSP4,186,92,2060.0,19
+LOW,Strong,Hydropower,SSP5,186,91,2050.0,22
+LOW,Strong,Offshore wind,SSP1,151,42,2060.0,29
+LOW,Strong,Offshore wind,SSP2,151,42,2075.0,27
+LOW,Strong,Offshore wind,SSP3,151,42,2100.0,52
+LOW,Strong,Offshore wind,SSP4,151,42,2075.0,32
+LOW,Strong,Offshore wind,SSP5,151,42,2075.0,20
+LOW,Strong,Onshore wind,SSP1,186,119,2035.0,1
+LOW,Strong,Onshore wind,SSP2,186,118,2035.0,1
+LOW,Strong,Onshore wind,SSP3,186,118,2040.0,3
+LOW,Strong,Onshore wind,SSP4,186,118,2035.0,1
+LOW,Strong,Onshore wind,SSP5,186,118,2035.0,1
+LOW,Strong,Solar PV,SSP1,186,135,2030.0,0
+LOW,Strong,Solar PV,SSP2,186,128,2035.0,0
+LOW,Strong,Solar PV,SSP3,186,127,2035.0,1
+LOW,Strong,Solar PV,SSP4,186,135,2030.0,0
+LOW,Strong,Solar PV,SSP5,186,129,2035.0,0
+LOW,Weak,Hydropower,SSP1,186,65,2050.0,42
+LOW,Weak,Hydropower,SSP2,186,71,2060.0,26
+LOW,Weak,Hydropower,SSP3,186,73,2075.0,34
+LOW,Weak,Hydropower,SSP4,186,72,2060.0,29
+LOW,Weak,Hydropower,SSP5,186,71,2050.0,40
+LOW,Weak,Offshore wind,SSP1,151,39,2075.0,36
+LOW,Weak,Offshore wind,SSP2,151,38,2075.0,30
+LOW,Weak,Offshore wind,SSP3,151,38,2100.0,60
+LOW,Weak,Offshore wind,SSP4,151,39,2075.0,36
+LOW,Weak,Offshore wind,SSP5,151,38,2075.0,23
+LOW,Weak,Onshore wind,SSP1,186,113,2035.0,1
+LOW,Weak,Onshore wind,SSP2,186,113,2040.0,1
+LOW,Weak,Onshore wind,SSP3,186,113,2040.0,3
+LOW,Weak,Onshore wind,SSP4,186,113,2035.0,1
+LOW,Weak,Onshore wind,SSP5,186,113,2040.0,1
+LOW,Weak,Solar PV,SSP1,186,125,2030.0,0
+LOW,Weak,Solar PV,SSP2,186,120,2035.0,0
+LOW,Weak,Solar PV,SSP3,186,119,2035.0,1
+LOW,Weak,Solar PV,SSP4,186,124,2030.0,0
+LOW,Weak,Solar PV,SSP5,186,120,2035.0,0

@@ -1,0 +1,10 @@
+# Models (1_Base_LCOE and 2_UK_Model)
+numpy
+pandas
+openpyxl
+# UK figures
+matplotlib
+# Optional, only for 1_Base_LCOE/2_Model/make_figures.py (world maps):
+# geopandas==0.14.4
+# pyogrio
+# plotly

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+~$*.xlsx
+# figures and LaTeX tables are re-made by the scripts
+*.png
+*.pdf
+1_Base_LCOE/3_Data_Outputs/figures/
+1_Base_LCOE/3_Data_Outputs/*.tex
+# source data that may not be redistributed
+1_Base_LCOE/1_Data_Inputs/IRENA_*.xlsx
+2_UK_Model/1_Data_Inputs/FES2025_Data_Workbook_V006.xlsx
