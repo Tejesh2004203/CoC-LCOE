@@ -1,5 +1,5 @@
 
-
+"""
 Four pages (sidebar):
   1. Global: model outputs     LCOE for 186 countries: clickable world map, country trends, technology comparison, cost breakdown.
   2. Global: your inputs       Move capex, O&M, capacity factor, WACC (sliders, or year by year in a table); LCOE recomputed with 1_Base_LCOE/2_Model/lcoe.py.
