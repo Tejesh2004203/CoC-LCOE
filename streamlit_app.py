@@ -1,5 +1,4 @@
 
-"""Thesis Streamlit app in one file.   Run from the project folder:   streamlit run streamlit_app.py
 
 Four pages (sidebar):
   1. Global: model outputs     LCOE for 186 countries: clickable world map, country trends, technology comparison, cost breakdown.
@@ -8,7 +7,7 @@ Four pages (sidebar):
   4. UK: your inputs           Own costs, curtailment (four buckets), grid connection capex, balancing costs, revenue and FX.
 Each page can overlay several scenarios ("Add to comparison").
 
-The LCOE and UK model code stays in 1_Base_LCOE/2_Model/ and 2_UK_Model/ (it is the model, not the app); everything that belongs to the app is in this file.
+The LCOE and UK model code stays in 1_Base_LCOE/2_Model/ and 2_UK_Model/ (it is the model, not the app) - need to ensure it is in the project folder, and paths are linked based on downloads --> can use a AI agent to implement. 
 Requirements: pip install -r requirements.txt   (numpy, pandas, streamlit, plotly, openpyxl)
 """
 import sys
